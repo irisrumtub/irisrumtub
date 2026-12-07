@@ -13,7 +13,7 @@
 
 ## 🇬🇧 English
 
-**31 · he/him · Saint Petersburg 🇷🇺**
+**31 · he/him · Amsterdam**
 
 Managing projects. Tried to step away from coding — Claude didn't let me.
 
@@ -30,7 +30,7 @@ Vibe-coding-haters gonna vibe-coding-hate.
 
 ## 🇷🇺 Русский
 
-**31 · м · Санкт-Петербург**
+**31 · м · Amsterdam**
 
 Управляю проектами. От кодинга попытался отойти — Клод не отпустил.
 
